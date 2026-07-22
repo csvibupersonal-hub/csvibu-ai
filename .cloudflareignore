@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+*.md
+src
+public
+prisma
+*.db
+.env
+.env.*
