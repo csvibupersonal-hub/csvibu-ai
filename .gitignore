@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+*.db
 
 # debug
 npm-debug.log*
@@ -41,3 +42,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+node_modules/
+dist/
+build/
+build-py/
+release-exe/
+.next/
+out/
+.wrangler/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/venv/
+Thumbs.db
+*.log
+.freebuff/
